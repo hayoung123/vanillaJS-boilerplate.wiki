@@ -2,7 +2,7 @@
 
 
 
-# Webpackdd으로 vanilla JS + Sass + img + svg 번들링하기
+# Webpack으로 vanilla JS + Sass + img + svg 번들링하기
 
 
 
